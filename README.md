@@ -55,6 +55,7 @@ The compiled installer and unpacked application files will be generated in the r
 
 Then go to the release folder and execute the .exe
 
+
 ### Project Structure
 
 /src: Contains the React frontend code, including UI components and styling.
